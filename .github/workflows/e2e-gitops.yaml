@@ -61,9 +61,9 @@ jobs:
       - name: Run Trivy vulnerability scanner in tarball mode
         uses: aquasecurity/trivy-action@v0.36.0
         with:
-          input: /github/workspace/supermariolatestdockerimage.tar
-          exit-code: '0'
-          severity: 'CRITICAL,HIGH'
+         input: supermariolatestdockerimage.tar
+         exit-code: '0'
+         severity: 'CRITICAL,HIGH'
 
   update_k8s_yaml_version_file_with_latest_image_tag:
     runs-on: ubuntu-latest
